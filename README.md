@@ -2,41 +2,28 @@
 
 # Hi, I’m Ayman
 
-I’m a software development student who builds command-line tools and JavaScript libraries. I like taking a repetitive task, turning it into something you can run in one command, and making the result easy to check.
+I’m a software development student. I build across the stack, from turning mockups into React interfaces to connecting an app to a database. I also enjoy writing small scripts that save me from doing the same thing twice.
 
-[Featured project](#featured-project) · [Toolbox](#toolbox) · [How I build](#how-i-build)
+[What I work on](#what-i-work-on) · [Toolbox](#toolbox) · [How I build](#how-i-build)
 
-## Featured project
+## What I work on
 
-<img src="assets/tool-flow.svg" width="900" alt="AetherFlow: describe a tool, check a known example, and load it by name.">
+<img src="assets/areas-of-work.svg" width="900" alt="Interfaces, APIs and data, and automation.">
 
-### [AetherFlow](https://github.com/iRuSu67/aether-flow)
-
-A TypeScript CLI and SDK that create reusable JavaScript tools from plain-English requests. Give the tool an example to check, save it, then load it from your app without another AI call.
-
-**A simple example:** ask for an addition tool and check that `2 + 3` gives `5`. Save it. A separate Node.js app can load the same tool and use it on new numbers. A passing check proves the example you gave it, not every possible input.
-
-[Watch the CLI demo](https://github.com/iRuSu67/aether-flow#see-it-in-the-terminal) · [Read the v0.3.0 release notes](https://github.com/iRuSu67/aether-flow/releases/tag/v0.3.0)
+- **Interfaces:** Work from a mockup, then check the result on different screen sizes.
+- **APIs and databases:** Connect application features to data, with a focus on making the flow easy to follow.
+- **Automation:** Make repetitive steps easier to run from the terminal.
 
 ## Toolbox
 
-<img src="assets/toolbox.svg" width="900" alt="Toolbox: CLI and SDK, interfaces, databases, and build tools.">
+<img src="assets/toolbox.svg" width="900" alt="TypeScript, Node.js, React, PostgreSQL, MySQL, Git, GitHub Actions, and Docker.">
 
-| Area | Tools I work with |
-| --- | --- |
-| CLI tools and libraries | TypeScript, JavaScript, Node.js |
-| Web interfaces | React and TypeScript |
-| Data | PostgreSQL, MySQL, SQL |
-| Builds and verification | Git, GitHub Actions, Docker |
+I use TypeScript and JavaScript for most of what I build. I’ve also worked with PHP and SQL, and I use Git and GitHub Actions to track and verify changes.
 
 ## How I build
 
 <img src="assets/build-loop.svg" width="900" alt="Build process: define a real task, verify the result, and demo the workflow.">
 
-- **Start with a real task.** Pick one workflow someone would actually want to repeat.
-- **Check a known result.** Test a small input with an answer I can verify, then try a different input or an edge case.
-- **Show the full path.** A short demo should show the command, the result, and what someone can do with it next.
-
-## What I’m exploring
-
-I’m interested in where AI belongs in developer tools. One distinction I’m exploring with AetherFlow: use a model to create or revise the tool, then run the saved code directly when the job repeats.
+1. Start with one task someone actually needs to do.
+2. Build a small version and check that it works on a real example.
+3. Write the setup down and show the workflow from start to finish.
