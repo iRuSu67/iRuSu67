@@ -4,6 +4,8 @@
 
 I’m a software development student. I build across the stack, from turning mockups into React interfaces to connecting an app to a database. I also enjoy writing small scripts that save me from doing the same thing twice.
 
+[LinkedIn](https://www.linkedin.com/in/ayman-lamaalam/)
+
 [What I work on](#what-i-work-on) · [Toolbox](#toolbox) · [How I build](#how-i-build)
 
 ## What I work on
