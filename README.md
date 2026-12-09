@@ -1,9 +1,11 @@
-# Hi, I’m Ayman
+<img src="assets/ayman-header.gif" width="900" alt="Ayman • Software development student • TypeScript, Node.js, and developer tools">
 
-I build developer tools with TypeScript and Node.js. I’m interested in how small, repeatable tools can make everyday development easier.
+## About me
 
-## Current project: AetherFlow
+I’m a software development student who likes building tools that take repetitive work off someone’s plate. I work with TypeScript and Node.js, and I like projects where I can show what happens from the first command to the finished result.
 
-[AetherFlow](https://github.com/iRuSu67/aether-flow) turns a plain-English request into a reusable JavaScript tool. Give it an example to check, save the tool, then run it again from your app without another AI call.
+<img src="assets/build-test-refine.gif" width="900" alt="My workflow: build, test, refine">
 
-[See the CLI demo](https://github.com/iRuSu67/aether-flow#see-it-in-the-terminal) · [What’s new in v0.3.0](https://github.com/iRuSu67/aether-flow/releases/tag/v0.3.0)
+## What I’m building
+
+[**AetherFlow**](https://github.com/iRuSu67/aether-flow) helps turn a plain-English request into a JavaScript tool you can test, save, and reuse without another AI call.
