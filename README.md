@@ -1,4 +1,4 @@
-<img src="assets/ayman-typography.gif" width="900" alt="Ayman • Software development student • TypeScript, Node.js, and developer tools">
+<img src="assets/ayman-arcade.gif" width="900" alt="Ayman’s pixel arcade title screen. A small runner jumps between platforms. TypeScript and Node.js.">
 
 ## About me
 
