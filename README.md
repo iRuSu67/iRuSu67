@@ -1,12 +1,14 @@
-<img src="assets/ayman-arcade-portfolio.gif" width="900" alt="Ayman | Software development | TypeScript and Node.js. An animated pixel runner jumps between platforms.">
+<img src="assets/ayman-pixel.gif" width="900" alt="Ayman | Software development | TypeScript and Node.js. An animated pixel runner jumps between platforms.">
 
 # Hi, I’m Ayman
 
-I’m a software development student who builds developer tools. I like taking a repetitive task, turning it into something you can run in one command, and making the result easy to check.
+I’m a software development student who builds command-line tools and JavaScript libraries. I like taking a repetitive task, turning it into something you can run in one command, and making the result easy to check.
 
 [Featured project](#featured-project) · [Toolbox](#toolbox) · [How I build](#how-i-build)
 
 ## Featured project
+
+<img src="assets/tool-flow.svg" width="900" alt="AetherFlow: describe a tool, check a known example, and load it by name.">
 
 ### [AetherFlow](https://github.com/iRuSu67/aether-flow)
 
@@ -18,6 +20,8 @@ A TypeScript CLI and SDK that create reusable JavaScript tools from plain-Englis
 
 ## Toolbox
 
+<img src="assets/toolbox.svg" width="900" alt="Toolbox: CLI and SDK, interfaces, databases, and build tools.">
+
 | Area | Tools I work with |
 | --- | --- |
 | CLI tools and libraries | TypeScript, JavaScript, Node.js |
@@ -26,6 +30,8 @@ A TypeScript CLI and SDK that create reusable JavaScript tools from plain-Englis
 | Builds and verification | Git, GitHub Actions, Docker |
 
 ## How I build
+
+<img src="assets/build-loop.svg" width="900" alt="Build process: define a real task, verify the result, and demo the workflow.">
 
 - **Start with a real task.** Pick one workflow someone would actually want to repeat.
 - **Check a known result.** Test a small input with an answer I can verify, then try a different input or an edge case.
